@@ -1,0 +1,6 @@
+{
+  "name": "MailBridge",
+  "description": "Session-only Gmail IMAP and SMTP webmail client with sandboxed reading pane, search, folder browsing, reply support, and downloadable local setup code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
